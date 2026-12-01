@@ -27,21 +27,21 @@
     "astro": "^7.4.4",
     "astro-portabletext": "^1.0.1",
     "groq": "^6.20.0",
-    "groq-js": "^2.0.1",
-    "isbot": "^5.2.2",
+    "groq-js": "^2.0.3",
+    "isbot": "^5.2.4",
     "leaflet": "^1.9.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "styled-components": "^6.6.0"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@types/leaflet": "^1.9.22",
-    "@types/node": "^26.6.5",
-    "pagefind": "^1.5.2",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.11",
+    "pagefind": "^1.6.0",
     "schema-dts": "^2.1.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
